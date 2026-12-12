@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CaseKita+ — casing HP dengan gaya yang kamu pilih.">
+  <title>CaseKita+ | Custom Your Style</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    CUSTOM YOUR STYLE · FREE PICKUP · MADE WITH LOVE
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home">CaseKita<span>+</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+      ☰
+    </button>
+
+    <nav id="mainNav">
+      <a href="#home" data-nav="home">Beranda</a>
+      <a href="#produk" data-nav="produk">Produk</a>
+      <a href="#galeri" data-nav="galeri">Galeri</a>
+      <a href="#studio" data-nav="studio">Studio Custom</a>
+      <a class="cart-nav" href="#keranjang">
+        Keranjang <b id="cartCount">0</b>
+      </a>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+
+      <div>
+        <a class="brand footer-brand" href="#home">
+          CaseKita<span>+</span>
+        </a>
+        <p>
+          Ekspresikan gayamu melalui casing HP yang dibuat
+          sesuai kepribadianmu.
+        </p>
+      </div>
+
+      <div>
+        <h4>Jelajahi</h4>
+        <a href="#produk">Semua Produk</a>
+        <a href="#galeri">Inspirasi Desain</a>
+        <a href="#studio">Studio Custom</a>
+      </div>
+
+      <div>
+        <h4>Bantuan</h4>
+        <a href="#keranjang">Keranjang</a>
+        <a href="#pesanan">Riwayat Pesanan</a>
+        <a href="#admin">Panel Pesanan Lokal</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 CaseKita+. Made for your everyday style.
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
